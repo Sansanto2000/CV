@@ -5,6 +5,7 @@ En la carpeta `Congresos-y-Eventos` se guardan los certificados de Congresos/Eve
 |Congreso/Evento    |Año    |Asistente  |Autor  |Conferencista  |Revisor  |
 |:------------------|:-----:|:---------:|:-----:|:-------------:|:-----:|
 |KHIPU              |2027   |           |       |               |🟢       |
+|EBEC               |2026   |🟢         |       |               |         |
 |ExperienciasUNLP   |2026   |🟢         |       |🟢             |         |
 |JCC                |2026   |🟢         |🟢      |🟢             |         |
 |WICC               |2026   |           |🟢2️⃣    |               |         |
