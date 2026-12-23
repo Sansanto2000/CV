@@ -2,20 +2,21 @@
 
 En la carpeta `Congresos-y-Eventos` se guardan los certificados de Congresos/Eventos en los que se participó de alguna forma. A continuación se resume la información disponible.
 
-|Congreso/Evento    |Año    |Asistente  |Autor  |Conferencista  |
-|:------------------|:-----:|:---------:|:-----:|:-------------:|
-|ExperienciasUNLP   |2026   |🟢         |       |🟢             |
-|JCC                |2026   |🟢         |🟢      |🟢             |
-|WICC               |2026   |           |🟢2️⃣    |               |
-|CLEI               |2025   |🟢         |🟢     |🟢             |
-|ExperienciasUNLP   |2025   |🟢         |       |🟢             |
-|WICC               |2025   |           |🟢     |               |
-|KHIPU              |2025   |🟢         |       |               |
-|WICC               |2024   |           |🟢     |               |
-|III_CIMA           |2024   |🟢         |       |🟢             |
-|Enigma             |2024   |🟢         |       |🟢             |
-|AUGM_JJI           |2024   |🟢         |🟢     |🟢             |
-|CACIC              |2024   |🟢         |🟢     |               |
+|Congreso/Evento    |Año    |Asistente  |Autor  |Conferencista  |Revisor  |
+|:------------------|:-----:|:---------:|:-----:|:-------------:|:-----:|
+|KHIPU              |2027   |           |       |               |🟢       |
+|ExperienciasUNLP   |2026   |🟢         |       |🟢             |         |
+|JCC                |2026   |🟢         |🟢      |🟢             |         |
+|WICC               |2026   |           |🟢2️⃣    |               |         |
+|CLEI               |2025   |🟢         |🟢     |🟢             |         |
+|ExperienciasUNLP   |2025   |🟢         |       |🟢             |         |
+|WICC               |2025   |           |🟢     |               |         |
+|KHIPU              |2025   |🟢         |       |               |         |
+|WICC               |2024   |           |🟢     |               |         |
+|III_CIMA           |2024   |🟢         |       |🟢             |         |
+|Enigma             |2024   |🟢         |       |🟢             |         |
+|AUGM_JJI           |2024   |🟢         |🟢     |🟢             |         |
+|CACIC              |2024   |🟢         |🟢     |               |         |
 
 ## Cursos
 
