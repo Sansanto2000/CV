@@ -19,9 +19,13 @@ En la carpeta `Congresos-y-Eventos` se guardan los certificados de Congresos/Eve
 |Enigma             |2024   |🟢         |       |🟢             |         |
 |AUGM_JJI           |2024   |🟢         |🟢     |🟢             |         |
 |CACIC              |2024   |🟢         |🟢     |               |         |
+|Eurographics_GCH   |2024   |           |🟡     |               |         |
+|JCC                |2024   |           |🟡     |               |         |
 |WICC               |2023   |           |🟡     |               |         |
+|CACIC              |2022   |           |🟡     |               |         |
+|AAA                |2022   |           |🟡     |               |         |
 
-🟡: Participación sin certificado. [EBEC 2026](http://sedici.unlp.edu.ar/handle/10915/201533), [EBEC 2024](http://sedici.unlp.edu.ar/handle/10915/173170), [WICC 2023](https://sedici.unlp.edu.ar/handle/10915/163242).
+🟡: Participación sin certificado. [EBEC 2026](http://sedici.unlp.edu.ar/handle/10915/201533), [EBEC 2024](http://sedici.unlp.edu.ar/handle/10915/173170), [WICC 2023](https://sedici.unlp.edu.ar/handle/10915/163242), [Eurographics GCH 2024](https://doi.org/10.2312/gch.20241243), JCC 2024 ([calibración](https://doi.org/10.1007/978-3-031-70807-7_5), [CB-RISE](https://doi.org/10.1007/978-3-031-70807-7_4)), [CACIC 2022](https://sedici.unlp.edu.ar/handle/10915/149571), [AAA 2022](https://sedici.unlp.edu.ar/handle/10915/164779).
 
 ## Cursos
 
