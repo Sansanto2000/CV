@@ -5,7 +5,7 @@ En la carpeta `Congresos-y-Eventos` se guardan los certificados de Congresos/Eve
 |Congreso/Evento    |Año    |Asistente  |Autor  |Conferencista  |Revisor  |
 |:------------------|:-----:|:---------:|:-----:|:-------------:|:-----:|
 |KHIPU              |2027   |           |       |               |🟢       |
-|EBEC               |2026   |🟢         |       |               |         |
+|EBEC               |2026   |🟢         |🟡     |               |         |
 |ExperienciasUNLP   |2026   |🟢         |       |🟢             |         |
 |JCC                |2026   |🟢         |🟢      |🟢             |         |
 |WICC               |2026   |           |🟢2️⃣    |               |         |
@@ -13,11 +13,14 @@ En la carpeta `Congresos-y-Eventos` se guardan los certificados de Congresos/Eve
 |ExperienciasUNLP   |2025   |🟢         |       |🟢             |         |
 |WICC               |2025   |           |🟢     |               |         |
 |KHIPU              |2025   |🟢         |       |               |         |
+|EBEC               |2024   |🟡         |🟡     |               |         |
 |WICC               |2024   |           |🟢     |               |         |
 |III_CIMA           |2024   |🟢         |       |🟢             |         |
 |Enigma             |2024   |🟢         |       |🟢             |         |
 |AUGM_JJI           |2024   |🟢         |🟢     |🟢             |         |
 |CACIC              |2024   |🟢         |🟢     |               |         |
+
+🟡: Participación sin certificado. [EBEC 2026](http://sedici.unlp.edu.ar/handle/10915/201533), [EBEC 2024](http://sedici.unlp.edu.ar/handle/10915/173170).
 
 ## Cursos
 
